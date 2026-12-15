@@ -1,14 +1,16 @@
+# Pinned to the exact versions used to train the .pkl models (Python 3.13.5)
+
 # --- Web app ---
 streamlit>=1.50.0      # app uses width="stretch", st.container(horizontal=True), st.pills
 plotly>=5.18.0
 
 # --- Data ---
 pandas>=2.0.0
-numpy>=1.24.0
-openpyxl>=3.1.0        # needed for .xlsx uploads in Batch mode (pd.read_excel)
+numpy==2.3.3
+openpyxl>=3.1.0        # needed for .xlsx uploads in Batch mode
 
-# --- Model loading / inference ---
+# --- Model loading / inference (must match training versions) ---
 joblib>=1.3.0
-scikit-learn>=1.3.0    # IMPORTANT: use the same version you trained the .pkl files with
-xgboost>=2.0.0         # required to unpickle both models
-catboost>=1.2.0        # required to unpickle voting_hard_model.pkl
+scikit-learn==1.9.0
+xgboost==3.3.0
+catboost==1.2.10
