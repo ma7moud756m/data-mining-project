@@ -1,0 +1,9 @@
+Model,Train Accuracy,Test Accuracy,Test Precision,Test Recall,Test F1
+Stacking,0.9516,0.9161,0.9885,0.8703,0.9256
+Voting Soft,0.9664,0.899,0.9495,0.8783,0.9125
+Voting Hard,0.9451,0.9082,0.9703,0.8737,0.9195
+Naive Bayes,0.8476,0.8457,0.8761,0.8652,0.8706
+XGBoost,0.9322,0.9199,0.9981,0.8681,0.9286
+Decision Tree,0.9922,0.8684,0.8899,0.891,0.8904
+KNN,0.8775,0.8398,0.8797,0.8492,0.8642
+Logistic Regression,0.8587,0.8592,0.874,0.8943,0.884
