@@ -333,7 +333,7 @@ HEALTHY_PRESET = {
 
 BORDERLINE_PRESET = {
     **HEALTHY_PRESET,
-    'age': 52,
+    'age': 73,
     'smoking_status': 'Former',
     'alcohol_consumption_per_week': 3.0,
     'physical_activity_minutes_per_week': 90,
